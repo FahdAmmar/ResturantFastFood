@@ -4,16 +4,29 @@
 <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Complete Responsive Food</title>
-      <link rel="stylesheet" href="style.css">
+      <meta name="description" content="موقع طعام متكامل لطلب الوجبات اللذيذة">
+      <title>🍽️ Complete Responsive Food Website</title>
+
+      <!-- Boxicons CSS -->
       <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+      <!-- Google Fonts -->
+      <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+      <!-- Custom CSS -->
+      <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-      <header>
-            <a href="" class="logo"><i class='bx bx-knife'></i>food</a>
-            <nav class="navbar">
+      <!-- ========== Header ========== -->
+      <header class="header">
+            <a href="#" class="logo">
+                  <i class='bx bx-knife'></i>
+                  <span>food</span>
+            </a>
+
+            <nav class="navbar" id="navbar">
                   <a href="#home">home</a>
                   <a href="#speciality">speciality</a>
                   <a href="#popular">popular</a>
@@ -21,340 +34,373 @@
                   <a href="#review">review</a>
                   <a href="#order">order</a>
             </nav>
-            <div id="bar"><i class='bx bx-menu'></i></div>
 
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                  <i class='bx bx-menu'></i>
+            </button>
       </header>
 
+      <!-- ========== Home Section ========== -->
       <section id="home" class="home">
             <div class="content">
-                  <h3>food made love</h3>
+                  <h3>food made with <span>love</span></h3>
                   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat quae magnam consequatur
-                        voluptatibus vel ipsam suscipit temporibus. Eveniet laborum aut, officiis, maiores reiciendis,
-                        omnis fugit distinctio soluta ratione dicta quae..</p>
-                  <a href="#" class="btn">order</a>
+                        voluptatibus vel ipsam suscipit temporibus.</p>
+                  <a href="#order" class="btn">order now</a>
             </div>
             <div class="image">
-                  <img src="images/home-img.png" />
+                  <img src="images/home-img.png" alt="Delicious food illustration" loading="lazy">
             </div>
       </section>
+
+      <!-- ========== Speciality Section ========== -->
       <section id="speciality" class="speciality">
-            <h1 class="heading">our<span>speciality</span></h1>
+            <h1 class="heading">our <span>speciality</span></h1>
+
             <div class="box-container">
-
-                  <div class="box">
-                        <img src="images/s-img-1.jpg" class="image" />
+                  <!-- Box 1 -->
+                  <article class="box">
+                        <img src="images/s-img-1.jpg" class="box-image" alt="Burger speciality" loading="lazy">
                         <div class="content">
-                              <img src="images/s-1.png" alt="">
-                              <h3>Tasty burger</h3>
-                              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius, ut!</p>
+                              <img src="images/s-1.png" alt="" loading="lazy">
+                              <h3>Tasty Burger</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
                         </div>
+                  </article>
 
-                  </div>
-                  <div class="box">
-                        <img src="images/s-img-2.jpg" class="image" />
+                  <!-- Box 2 -->
+                  <article class="box">
+                        <img src="images/s-img-2.jpg" class="box-image" alt="Pizza speciality" loading="lazy">
                         <div class="content">
-                              <img src="images/s-2.png" alt="">
-                              <h3>Tasty burger</h3>
-                              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius, ut!</p>
+                              <img src="images/s-2.png" alt="" loading="lazy">
+                              <h3>Delicious Pizza</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
                         </div>
+                  </article>
 
-                  </div>
-                  <div class="box">
-                        <img src="images/s-img-3.jpg" class="image" />
+                  <!-- Box 3 -->
+                  <article class="box">
+                        <img src="images/s-img-3.jpg" class="box-image" alt="Pasta speciality" loading="lazy">
                         <div class="content">
-                              <img src="images/s-3.png" alt="">
-                              <h3>Tasty burger</h3>
-                              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius, ut!</p>
+                              <img src="images/s-3.png" alt="" loading="lazy">
+                              <h3>Creamy Pasta</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
                         </div>
+                  </article>
 
-                  </div>
-                  <div class="box">
-                        <img src="images/s-img-4.jpg" class="image" />
+                  <!-- Box 4 -->
+                  <article class="box">
+                        <img src="images/s-img-4.jpg" class="box-image" alt="Sandwich speciality" loading="lazy">
                         <div class="content">
-                              <img src="images/s-4.png" alt="">
-                              <h3>Tasty burger</h3>
-                              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius, ut!</p>
+                              <img src="images/s-4.png" alt="" loading="lazy">
+                              <h3>Fresh Sandwich</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
                         </div>
+                  </article>
 
-                  </div>
-                  <div class="box">
-                        <img src="images/s-img-5.jpg" class="image" />
+                  <!-- Box 5 -->
+                  <article class="box">
+                        <img src="images/s-img-5.jpg" class="box-image" alt="Cake speciality" loading="lazy">
                         <div class="content">
-                              <img src="images/s-5.png" alt="">
-                              <h3>Tasty burger</h3>
-                              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius, ut!</p>
+                              <img src="images/s-5.png" alt="" loading="lazy">
+                              <h3>Sweet Cake</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
                         </div>
+                  </article>
 
-                  </div>
-                  <div class="box">
-                        <img src="images/s-img-6.jpg" class="image" />
+                  <!-- Box 6 -->
+                  <article class="box">
+                        <img src="images/s-img-6.jpg" class="box-image" alt="Drink speciality" loading="lazy">
                         <div class="content">
-                              <img src="images/s-6.png" alt="">
-                              <h3>Tasty burger</h3>
-                              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius, ut!</p>
+                              <img src="images/s-6.png" alt="" loading="lazy">
+                              <h3>Cool Drinks</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
                         </div>
-
-                  </div>
+                  </article>
             </div>
-
       </section>
-      <section class="popular" id="popular">
+
+      <!-- ========== Popular Section ========== -->
+      <section id="popular" class="popular">
             <h1 class="heading">most <span>popular</span> foods</h1>
 
             <div class="box-container">
-                  <div class="box">
-                        <div class="price">$5-%20</div>
-                        <img src="images/p-1.jpg" alt="">
-                        <h3>tasty burger</h3>
-                        <div class="start">
+                  <!-- Item 1 -->
+                  <article class="box">
+                        <span class="price">$5 - $20</span>
+                        <img src="images/p-1.jpg" alt="Tasty Burger" loading="lazy">
+                        <h3>Tasty Burger</h3>
+                        <div class="stars">
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
+                              <i class='bx bxs-star-half'></i>
                         </div>
-                        <a href="#" class="btn">order now</a>
-                  </div>
+                        <a href="#order" class="btn">order now</a>
+                  </article>
 
-                  <div class="box">
-                        <div class="price">$2-%10</div>
-                        <img src="images/p-2.jpg" alt="">
-                        <h3>tasty cakes</h3>
-                        <div class="start">
+                  <!-- Item 2 -->
+                  <article class="box">
+                        <span class="price">$2 - $10</span>
+                        <img src="images/p-2.jpg" alt="Tasty Cakes" loading="lazy">
+                        <h3>Tasty Cakes</h3>
+                        <div class="stars">
+                              <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                         </div>
-                        <a href="#" class="btn">order now</a>
-                  </div>
+                        <a href="#order" class="btn">order now</a>
+                  </article>
 
-                  <div class="box">
-                        <div class="price">$7-%30</div>
-                        <img src="images/p-3.jpg" alt="">
-                        <h3>tasty sweet</h3>
-                        <div class="start">
+                  <!-- Item 3 -->
+                  <article class="box">
+                        <span class="price">$7 - $30</span>
+                        <img src="images/p-3.jpg" alt="Tasty Sweets" loading="lazy">
+                        <h3>Tasty Sweets</h3>
+                        <div class="stars">
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
-                              <i class='bx bxs-star'></i>
+                              <i class='bx bxs-star-half'></i>
                         </div>
-                        <a href="#" class="btn">order now</a>
-                  </div>
+                        <a href="#order" class="btn">order now</a>
+                  </article>
 
-                  <div class="box">
-                        <div class="price">$5-%20</div>
-                        <img src="images/p-4.jpg" alt="">
-                        <h3>tasty cupcakes</h3>
-                        <div class="start">
+                  <!-- Item 4 -->
+                  <article class="box">
+                        <span class="price">$5 - $20</span>
+                        <img src="images/p-4.jpg" alt="Tasty Cupcakes" loading="lazy">
+                        <h3>Tasty Cupcakes</h3>
+                        <div class="stars">
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                         </div>
-                        <a href="#" class="btn">order now</a>
-                  </div>
+                        <a href="#order" class="btn">order now</a>
+                  </article>
 
-                  <div class="box">
-                        <div class="price">$5-%20</div>
-                        <img src="images/p-5.jpg" alt="">
-                        <h3>cold drinks</h3>
-                        <div class="start">
+                  <!-- Item 5 -->
+                  <article class="box">
+                        <span class="price">$3 - $15</span>
+                        <img src="images/p-5.jpg" alt="Cold Drinks" loading="lazy">
+                        <h3>Cold Drinks</h3>
+                        <div class="stars">
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
+                              <i class='bx bxs-star-half'></i>
                         </div>
-                        <a href="#" class="btn">order now</a>
-                  </div>
+                        <a href="#order" class="btn">order now</a>
+                  </article>
 
-                  <div class="box">
-                        <div class="price">$5-%20</div>
-                        <img src="images/p-6.jpg" alt="">
-                        <h3>cold ice</h3>
-                        <div class="start">
+                  <!-- Item 6 -->
+                  <article class="box">
+                        <span class="price">$4 - $18</span>
+                        <img src="images/p-6.jpg" alt="Ice Cream" loading="lazy">
+                        <h3>Ice Cream</h3>
+                        <div class="stars">
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                         </div>
-                        <a href="#" class="btn">order now</a>
-                  </div>
+                        <a href="#order" class="btn">order now</a>
+                  </article>
             </div>
       </section>
-      <section class="gallery" id="gallery">
+
+      <!-- ========== Gallery Section ========== -->
+      <section id="gallery" class="gallery">
             <h1 class="heading">our food <span>gallery</span></h1>
+
             <div class="box-container">
-                  <div class="box">
-                        <img src="images/g-1.jpg" alt="">
+                  <!-- Gallery items 1-9 -->
+                  <article class="box">
+                        <img src="images/g-1.jpg" alt="Gallery food 1" loading="lazy">
                         <div class="content">
-                              <h3>tasty food</h3>
-                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, dolorem.</p>
-                              <a href="#" class="btn">order now</a>
+                              <h3>Tasty Food</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur.</p>
+                              <a href="#order" class="btn">order now</a>
                         </div>
-                  </div>
-                  <div class="box">
-                        <img src="images/g-2.jpg" alt="">
+                  </article>
+
+                  <article class="box">
+                        <img src="images/g-2.jpg" alt="Gallery food 2" loading="lazy">
                         <div class="content">
-                              <h3>tasty food</h3>
-                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, dolorem.</p>
-                              <a href="#" class="btn">order now</a>
+                              <h3>Tasty Food</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur.</p>
+                              <a href="#order" class="btn">order now</a>
                         </div>
+                  </article>
 
-
-                  </div>
-                  <div class="box">
-                        <img src="images/g-3.jpg" alt="">
+                  <article class="box">
+                        <img src="images/g-3.jpg" alt="Gallery food 3" loading="lazy">
                         <div class="content">
-                              <h3>tasty food</h3>
-                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, dolorem.</p>
-                              <a href="#" class="btn">order now</a>
+                              <h3>Tasty Food</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur.</p>
+                              <a href="#order" class="btn">order now</a>
                         </div>
+                  </article>
 
-
-                  </div>
-                  <div class="box">
-                        <img src="images/g-4.jpg" alt="">
+                  <article class="box">
+                        <img src="images/g-4.jpg" alt="Gallery food 4" loading="lazy">
                         <div class="content">
-                              <h3>tasty food</h3>
-                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, dolorem.</p>
-                              <a href="#" class="btn">order now</a>
+                              <h3>Tasty Food</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur.</p>
+                              <a href="#order" class="btn">order now</a>
                         </div>
+                  </article>
 
-
-                  </div>
-                  <div class="box">
-                        <img src="images/g-5.jpg" alt="">
+                  <article class="box">
+                        <img src="images/g-5.jpg" alt="Gallery food 5" loading="lazy">
                         <div class="content">
-                              <h3>tasty food</h3>
-                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, dolorem.</p>
-                              <a href="#" class="btn">order now</a>
+                              <h3>Tasty Food</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur.</p>
+                              <a href="#order" class="btn">order now</a>
                         </div>
+                  </article>
 
-
-                  </div>
-                  <div class="box">
-                        <img src="images/g-6.jpg" alt="">
+                  <article class="box">
+                        <img src="images/g-6.jpg" alt="Gallery food 6" loading="lazy">
                         <div class="content">
-                              <h3>tasty food</h3>
-                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, dolorem.</p>
-                              <a href="#" class="btn">order now</a>
+                              <h3>Tasty Food</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur.</p>
+                              <a href="#order" class="btn">order now</a>
                         </div>
+                  </article>
 
-
-                  </div>
-                  <div class="box">
-                        <img src="images/g-7.jpg" alt="">
+                  <article class="box">
+                        <img src="images/g-7.jpg" alt="Gallery food 7" loading="lazy">
                         <div class="content">
-                              <h3>tasty food</h3>
-                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, dolorem.</p>
-                              <a href="#" class="btn">order now</a>
+                              <h3>Tasty Food</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur.</p>
+                              <a href="#order" class="btn">order now</a>
                         </div>
+                  </article>
 
-
-                  </div>
-                  <div class="box">
-                        <img src="images/g-8.jpg" alt="">
+                  <article class="box">
+                        <img src="images/g-8.jpg" alt="Gallery food 8" loading="lazy">
                         <div class="content">
-                              <h3>tasty food</h3>
-                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, dolorem.</p>
-                              <a href="#" class="btn">order now</a>
+                              <h3>Tasty Food</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur.</p>
+                              <a href="#order" class="btn">order now</a>
                         </div>
+                  </article>
 
-
-                  </div>
-                  <div class="box">
-                        <img src="images/g-9.jpg" alt="">
+                  <article class="box">
+                        <img src="images/g-9.jpg" alt="Gallery food 9" loading="lazy">
                         <div class="content">
-                              <h3>tasty food</h3>
-                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, dolorem.</p>
-                              <a href="#" class="btn">order now</a>
+                              <h3>Tasty Food</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur.</p>
+                              <a href="#order" class="btn">order now</a>
                         </div>
-                  </div>
+                  </article>
             </div>
       </section>
-      <section class="review" id="review">
+
+      <!-- ========== Review Section ========== -->
+      <section id="review" class="review">
             <h1 class="heading">our customers <span>reviews</span></h1>
+
             <div class="box-container">
-                  <div class="box">
-                        <img src="images/pic1.png" alt="">
-                        <h3> john deo</h3>
-                        <div class="start">
+                  <!-- Review 1 -->
+                  <article class="box">
+                        <img src="images/pic1.png" alt="Customer John Deo" loading="lazy">
+                        <h3>John Deo</h3>
+                        <div class="stars">
+                              <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                         </div>
                         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse natus magnam dicta.</p>
-                  </div>
+                  </article>
 
-                  <div class="box">
-                        <img src="images/pic2.png" alt="">
-                        <h3> john deo</h3>
-                        <div class="start">
+                  <!-- Review 2 -->
+                  <article class="box">
+                        <img src="images/pic2.png" alt="Customer Sarah Smith" loading="lazy">
+                        <h3>Sarah Smith</h3>
+                        <div class="stars">
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
+                              <i class='bx bxs-star-half'></i>
                         </div>
                         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse natus magnam dicta.</p>
-                  </div>
+                  </article>
 
-                  <div class="box">
-                        <img src="images/pic3.png" alt="">
-                        <h3> john deo</h3>
-                        <div class="start">
+                  <!-- Review 3 -->
+                  <article class="box">
+                        <img src="images/pic3.png" alt="Customer Mike Johnson" loading="lazy">
+                        <h3>Mike Johnson</h3>
+                        <div class="stars">
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                               <i class='bx bxs-star'></i>
                         </div>
                         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse natus magnam dicta.</p>
-                  </div>
+                  </article>
             </div>
-
       </section>
+
+      <!-- ========== Order Section ========== -->
       <section id="order" class="order">
             <h1 class="heading"><span>order</span> now</h1>
+
             <div class="row">
-                  <div class="image"> <img src="images/order-img.jpg" alt=""></div>
-                  <form action="">
+                  <div class="image">
+                        <img src="images/order-img.jpg" alt="Order food illustration" loading="lazy">
+                  </div>
+
+                  <form class="order-form" id="orderForm">
                         <div class="inputBox">
-                              <input type="text" placeholder="name">
-                              <input type="email" placeholder="email">
+                              <input type="text" placeholder="Your Name" required aria-label="Your name">
+                              <input type="email" placeholder="Your Email" required aria-label="Your email">
                         </div>
 
                         <div class="inputBox">
-                              <input type="number" placeholder="number">
-                              <input type="text" placeholder="food ">
-                        </div>
-                        <div class="bt">
-                              <textarea cols="30" rows="10" name="" id="" placeholder="address"></textarea>
-                              <button type="submit" class="btn">order now</button>
+                              <input type="tel" placeholder="Phone Number" required pattern="[0-9]{10,15}"
+                                    aria-label="Phone number">
+                              <input type="text" placeholder="Food Name" required aria-label="Food name">
                         </div>
 
+                        <textarea cols="30" rows="5" placeholder="Delivery Address" required
+                              aria-label="Delivery address"></textarea>
+
+                        <button type="submit" class="btn">order now</button>
                   </form>
             </div>
       </section>
 
-      <section class="footer" id="footer">
+      <!-- ========== Footer ========== -->
+      <footer class="footer">
             <div class="share">
-                  <a href="" class="btn">facebook</a>
-                  <a href="" class="btn">twitter</a>
-                  <a href="" class="btn">instgram</a>
-                  <a href="" class="btn">pinterest</a>
-                  <a href="" class="btn">linkedind</a>
+                  <a href="#" class="btn" aria-label="Facebook"><i class='bx bxl-facebook'></i> facebook</a>
+                  <a href="#" class="btn" aria-label="Twitter"><i class='bx bxl-twitter'></i> twitter</a>
+                  <a href="#" class="btn" aria-label="Instagram"><i class='bx bxl-instagram'></i> instagram</a>
+                  <a href="#" class="btn" aria-label="Pinterest"><i class='bx bxl-pinterest'></i> pinterest</a>
+                  <a href="#" class="btn" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i> linkedin</a>
             </div>
-            <h1 class="credit">created by <span>Eng:fahd ammar</span> all rights reserved</h1>
+            <p class="credit">Created by <span>Eng: Fahd Ammar</span> | All Rights Reserved &copy; <span
+                        id="year"></span></p>
+      </footer>
 
-      </section>
+      <!-- Scroll to Top Button -->
+      <button id="scrollToTop" class="scroll-btn" aria-label="Scroll to top">
+            <i class='bx bx-chevron-up'></i>
+      </button>
 
-      <i id="scroll" class='bx bx-chevron-up'></i>
-
-
-
+      <!-- Custom JavaScript -->
       <script src="main.js"></script>
-      <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
-
 </body>
 
 </html>
